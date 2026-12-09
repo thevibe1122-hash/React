@@ -1,0 +1,71 @@
+body{
+  background-image: url(assets/background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed ;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.stop-watch{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 5px solid;
+  border-radius: 50px;
+  backdrop-filter: blur(5px);
+  padding: 30px;
+}
+
+.display{
+  color: rgb(255, 255, 255);
+  font-size: 5rem;
+  font-weight: bold;
+  font-family: monospace;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.715);
+  text-align: center;
+  
+} 
+
+.controls button{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px;
+  min-width: 125px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: background-color ease 0.5s;
+
+}
+
+.start{
+  background-color: hsl(115, 100%, 40%);
+}
+
+.start:hover{
+  background-color: hsl(115, 100%, 30%);
+}
+
+.stop{
+  background-color: hsl(10, 90%, 50%);
+}
+
+.stop:hover{
+  background-color: hsl(10, 90%, 45%);
+}
+
+.reset{
+  background-color: hsl(205, 90%, 60%);
+}
+
+.reset:hover{
+  background-color: hsl(205, 90%, 50%);
+}
+  
+ 
